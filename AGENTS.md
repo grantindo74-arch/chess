@@ -8,7 +8,7 @@
 - **Owner / GitHub Account:** `grantindo74-arch` (personal, public repo)
 - **Repository:** https://github.com/grantindo74-arch/chess
 - **Local Path:** `C:\Users\user\code\personal\chess`
-- **Status:** Newly initialized (empty starter repo — goal and design not defined yet)
+- **Status:** Planning phase — v1 blueprint drafted in `DESIGN-PLAN.md`, awaiting family buy-in and user approval before building
 
 ## Key Files
 - `AGENTS.md` — Project rules and reference (this file)
